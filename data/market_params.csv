@@ -1,0 +1,9 @@
+Parameter,Symbol,Value,Unit,Source / method
+Spot USD/THB (close 2026-12-04),S0,33.814,THB per USD,Yahoo Finance USDTHB=X daily close
+THB policy rate (domestic),r_d,0.0100,per year (cont. approx),Bank of Thailand MPC 28 Oct 2026: held at 1.00%
+USD fed funds midpoint (foreign),r_f,0.03875,per year (cont. approx),FOMC 28 Oct 2026: target range 3.75-4.00%
+Historical volatility (5y daily),sigma_hist,0.0856,per year,std of daily log returns x sqrt(252)
+Historical volatility (last 1y),sigma_1y,0.0719,per year,last 252 returns
+EWMA volatility (lambda=0.94),sigma_ewma,0.0480,per year,RiskMetrics EWMA at 2026-12-04
+Excess kurtosis of daily returns,kurt,1.41,,Jarque-Bera p < 1e-20 (fat tails; a limitation of GBM)
+1y forward (covered interest parity),F0,32.856,THB per USD,S0*exp((r_d-r_f)*1)
